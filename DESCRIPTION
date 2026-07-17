@@ -1,7 +1,7 @@
 Package: depCenDiff
 Type: Package
 Title: Example package for dependent censoring synthesis via diffusion
-Version: 0.1.0
+Version: 0.1.1.9000
 Authors@R: c(
     person(
       "Hyun-Soo", "Zhang",
@@ -11,7 +11,7 @@ Authors@R: c(
   )
 Description: More about what it does (maybe more than one line).
     Continuation lines should be indented.
-License: GPL (>= 3)
+License: MIT + file LICENSE
 Imports: 
   dplyr,
   checkmate
